@@ -1,0 +1,5 @@
+Day 3 starts with full time project dedication, we begin to prepare our prototype for our project, the first step was to create a schematic diagram for the circuit to ensure that the soldered would work as predicted, we connected our batteries and gyroscope alongside the rest our parts to create a functioning diagram that fulfilled our project requirements,after completting the diagram, we ran simulations on it.
+
+Upon ensuring that the diagram would work using the simulation we bagan soldering our parts on a bread board to serve as a working prototype for us to test out, after completing the soldering which was required to be extremly precise so as to avoid ruining any of the parts. we began working on our code.
+
+We used an open source code from a similar project as ours to build further upon,the example code was used as a base for our code, we edited it to fulfill our specific requirements, such as ensuring that the gyroscope will also be fully applicable while not grounded on a desk and in the air.
